@@ -66,7 +66,9 @@ createServer((request, response) => {
     'content-length': size,
     'cache-control': 'no-store',
   });
-  createReadStream(file).pipe(response);
+  // A screenshot tool or a health check may ask with HEAD; answer it without opening the file.
+  if (request.method === 'HEAD') response.end();
+  else createReadStream(file).pipe(response);
 }).listen(port, '127.0.0.1', () => {
-  console.log(`game/ is on http://localhost:${port}`);
+  console.log(`game/ is on http://localhost:${port}  (index.html, then ?shot=start|play|build|end&seed=7)`);
 });

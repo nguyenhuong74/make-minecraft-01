@@ -3,14 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pocket Quarry</title>
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0918">
+<title>Fliprock Isles — a gravity-flipped voxel sandbox</title>
+<link rel="icon" href="data:,">
+<meta name="description" content="Fliprock Isles: mine, build and flip gravity across a floating voxel archipelago. Six sun-shards hide on the tops and under the bellies of the isles.">
 <style>
-  html, body { margin: 0; height: 100%; overflow: hidden; background: #11141b; }
-  #game { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block; touch-action: none; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0b0918; }
+  #game {
+    position: fixed; inset: 0; width: 100%; height: 100%;
+    object-fit: contain; display: block; touch-action: none; cursor: crosshair;
+  }
 </style>
 </head>
 <body>
-<canvas id="game" aria-label="Pocket Quarry: dig through the block ground, place blocks and bring up six gems"></canvas>
+<canvas id="game" aria-label="Fliprock Isles: a floating voxel archipelago where gravity flips, so you can mine and build on island tops and undersides. A and D walk, W jumps, G flips gravity, left click mines, right click places, 1 to 6 pick a block">Fliprock Isles is drawn here by a canvas: open this page in a desktop browser with JavaScript on.</canvas>
+<noscript>Fliprock Isles needs JavaScript: the isles are drawn and simulated by game/src/main.js.</noscript>
 <script type="module" src="./src/main.js"></script>
 </body>
 </html>
